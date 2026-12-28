@@ -216,6 +216,19 @@
     color: #fff;
     text-decoration: none;
   }
+  .photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+  }
+  .photo-gallery img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
 </style>
 </head>
 <body>
@@ -266,9 +279,11 @@
 
 <section>
   <h2 class="section-title">हमारे काम की झलक</h2>
-  <div class="gallery-note">
-    📷 यहाँ जल्द ही पिछले कार्यक्रमों की तस्वीरें लगेंगी।<br>
-    (बफर सेटअप, सजावट और व्यंजनों की फ़ोटो जोड़ने से ग्राहकों का भरोसा बढ़ेगा)
+  <div class="photo-gallery">
+    <img src="photo1.jpg" alt="Sumiran Caters buffet setup">
+    <img src="photo2.jpg" alt="Sumiran Caters catering setup">
+    <img src="photo3.jpg" alt="Sumiran Caters buffet table">
+    <img src="photo4.jpg" alt="Sumiran Caters banquet buffet">
   </div>
 </section>
 
