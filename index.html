@@ -70,12 +70,14 @@
     font-size: 15px;
   }
   .btn-call {
-    background: var(--primary);
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
     color: #fff;
+    box-shadow: 0 4px 12px rgba(184,134,11,0.35);
   }
   .btn-whatsapp {
-    background: var(--accent);
+    background: linear-gradient(135deg, var(--accent), #1b5e20);
     color: #fff;
+    box-shadow: 0 4px 12px rgba(46,125,50,0.35);
   }
   section {
     max-width: 900px;
@@ -114,9 +116,12 @@
   .service-card {
     background: var(--card-bg);
     border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 20px;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
   }
+  .service-card:hover { transform: translateY(-3px); }
   .service-card h3 {
     color: var(--primary-dark);
     margin-bottom: 8px;
@@ -193,13 +198,15 @@
     cursor: pointer;
   }
   footer {
-    background: var(--primary-dark);
-    color: #fff;
+    background: linear-gradient(135deg, #3a2a0a, #1f1605);
+    color: #ffffff;
     text-align: center;
-    padding: 30px 20px;
+    padding: 35px 20px;
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.2);
   }
-  footer h3 { margin-bottom: 10px; }
-  footer a { color: #fff; text-decoration: underline; }
+  footer h3 { margin-bottom: 10px; color: #f5d98b; font-size: 20px; letter-spacing: 0.5px; }
+  footer p { color: #f0e6d2; }
+  footer a { color: #f5d98b; text-decoration: underline; font-weight: bold; }
   .map-link {
     display: inline-block;
     margin-top: 15px;
@@ -216,7 +223,7 @@
 <div class="top-bar">१००% शुद्ध शाकाहारी व्यवस्था • लखनऊ रोड, रायबरेली</div>
 
 <header>
-  <img src="logo.jpg" alt="Sumiran Caters Logo" style="width:120px;height:120px;border-radius:50%;object-fit:cover;margin-bottom:10px;">
+  <img src="logo.jpg" alt="Sumiran Caters Logo" style="width:120px;height:120px;border-radius:50%;object-fit:cover;margin-bottom:10px;box-shadow:0 6px 18px rgba(0,0,0,0.25);border:3px solid var(--primary);">
   <h1>सुमिरन कैटर्स एण्ड बारदाना</h1>
   <p class="tagline">शुद्ध शाकाहारी व्यवस्था</p>
   <div class="call-btn-wrap">
