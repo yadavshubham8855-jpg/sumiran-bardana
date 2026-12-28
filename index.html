@@ -229,6 +229,59 @@
     border: 1px solid var(--border);
     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
   }
+
+  #floatWhatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    text-decoration: none;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+    z-index: 999;
+  }
+  #backToTop {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: var(--primary-dark);
+    color: white;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+    z-index: 999;
+    display: none;
+  }
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .hours-note {
+    text-align: center;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    margin: 20px auto;
+    max-width: 600px;
+    font-weight: bold;
+  }
 </style>
 </head>
 <body>
@@ -245,6 +298,7 @@
   </div>
   <p style="opacity:0.8;">शुद्ध शाकाहारी • भरोसेमंद सेवा • रायबरेली</p>
 </header>
+<div class="hours-note">🕒 संपर्क का समय: सुबह 9:00 बजे से रात 9:00 बजे तक (हर दिन)</div>
 
 <section class="intro">
   <h2 class="section-title">सुमिरन कैटर्स एण्ड बारदाना</h2>
@@ -362,5 +416,29 @@ document.getElementById('bookingForm').addEventListener('submit', function(e) {
 });
 </script>
 
+
+<a href="https://wa.me/919369883530?text=नमस्ते%2C%20मुझे%20कैटरिंग%20के%20बारे%20में%20जानकारी%20चाहिए" target="_blank" id="floatWhatsapp" aria-label="WhatsApp">💬</a>
+<button id="backToTop" aria-label="Back to top">⬆️</button>
+
+<script>
+window.addEventListener('scroll', function() {
+  var btn = document.getElementById('backToTop');
+  if (window.scrollY > 300) { btn.style.display = 'block'; } else { btn.style.display = 'none'; }
+});
+document.getElementById('backToTop').addEventListener('click', function() {
+  window.scrollTo({top: 0, behavior: 'smooth'});
+});
+
+var sections = document.querySelectorAll('section');
+sections.forEach(function(sec) { sec.classList.add('fade-in'); });
+
+var observer = new IntersectionObserver(function(entries) {
+  entries.forEach(function(entry) {
+    if (entry.isIntersecting) { entry.target.classList.add('visible'); }
+  });
+}, {threshold: 0.1});
+
+sections.forEach(function(sec) { observer.observe(sec); });
+</script>
 </body>
 </html>
