@@ -305,57 +305,76 @@
     box-shadow: 0 2px 8px rgba(0,0,0,0.15);
     z-index: 999;
   }
+
+  #langToggle {
+    position: fixed;
+    top: 50px;
+    left: 15px;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    z-index: 999;
+    color: var(--text);
+  }
+  .lang-en { display: none; }
+  body.show-en .lang-hi { display: none; }
+  body.show-en .lang-en { display: inline; }
 </style>
 </head>
 <body>
 
-<div class="top-bar">१००% शुद्ध शाकाहारी व्यवस्था • लखनऊ रोड, रायबरेली</div>
+<div class="top-bar"><span class="lang-hi">१००% शुद्ध शाकाहारी व्यवस्था • लखनऊ रोड, रायबरेली</span><span class="lang-en">100% Pure Vegetarian Service - Lucknow Road, Raebareli</span></div>
 
 <header>
   <img src="logo.jpg" alt="Sumiran Caters Logo" style="width:120px;height:120px;border-radius:50%;object-fit:cover;margin-bottom:10px;box-shadow:0 6px 18px rgba(0,0,0,0.25);border:3px solid var(--primary);">
-  <h1>सुमिरन कैटर्स एण्ड बारदाना</h1>
-  <p class="tagline">शुद्ध शाकाहारी व्यवस्था</p>
+  <h1><span class="lang-hi">सुमिरन कैटर्स एण्ड बारदाना</span><span class="lang-en">Sumiran Caters & Bardana</span></h1>
+  <p class="tagline"><span class="lang-hi">शुद्ध शाकाहारी व्यवस्था</span><span class="lang-en">Pure Vegetarian Service</span></p>
   <div class="call-btn-wrap">
-    <a class="btn btn-call" href="tel:9369883530">📞 कॉल करें: 9369883530</a>
-    <a class="btn btn-whatsapp" href="https://wa.me/919369883530?text=नमस्ते%2C%20मुझे%20कैटरिंग%20के%20बारे%20में%20जानकारी%20चाहिए" target="_blank">💬 व्हाट्सएप पर बात करें</a>
+    <a class="btn btn-call" href="tel:9369883530"><span class="lang-hi">📞 कॉल करें: 9369883530</span><span class="lang-en">Call: 9369883530</span></a>
+    <a class="btn btn-whatsapp" href="https://wa.me/919369883530?text=नमस्ते%2C%20मुझे%20कैटरिंग%20के%20बारे%20में%20जानकारी%20चाहिए" target="_blank"><span class="lang-hi">💬 व्हाट्सएप पर बात करें</span><span class="lang-en">Chat on WhatsApp</span></a>
   </div>
-  <p style="opacity:0.8;">शुद्ध शाकाहारी • भरोसेमंद सेवा • रायबरेली</p>
+  <p style="opacity:0.8;"><span class="lang-hi">शुद्ध शाकाहारी • भरोसेमंद सेवा • रायबरेली</span><span class="lang-en">Pure Vegetarian - Trusted Service - Raebareli</span></p>
 </header>
-<div class="hours-note">🕒 संपर्क का समय: सुबह 9:00 बजे से रात 9:00 बजे तक (हर दिन)</div>
+<div class="hours-note"><span class="lang-hi">🕒 संपर्क का समय: सुबह 9:00 बजे से रात 9:00 बजे तक (हर दिन)</span><span class="lang-en">Contact hours: 9:00 AM to 9:00 PM (Everyday)</span></div>
 
 <section class="intro">
-  <h2 class="section-title">सुमिरन कैटर्स एण्ड बारदाना</h2>
-  <p class="quote">"रिश्ता आप तय करें, व्यवस्था हम करेंगे"</p>
-  <p>शादी-विवाह, मुण्डन, तिलक एवं सभी शुभ अवसरों पर शानदार बफर सिस्टम, क्राकरी एवं फुल कैटरिंग व्यवस्था।</p>
+  <h2 class="section-title"><span class="lang-hi">सुमिरन कैटर्स एण्ड बारदाना</span><span class="lang-en">Sumiran Caters & Bardana</span></h2>
+  <p class="quote"><span class="lang-hi">"रिश्ता आप तय करें, व्यवस्था हम करेंगे"</span><span class="lang-en">You decide the relation, we handle the arrangements</span></p>
+  <p><span class="lang-hi">शादी-विवाह, मुण्डन, तिलक एवं सभी शुभ अवसरों पर शानदार बफर सिस्टम, क्राकरी एवं फुल कैटरिंग व्यवस्था।</span><span class="lang-en">Grand buffet system, crockery and full catering arrangements for weddings, tonsure ceremonies, tilak and all auspicious occasions.</span></p>
   <div class="booking-urgent">
-    📅 तत्काल बुकिंग के लिए कॉल करें: 9369883530, 9455617432
+    <span class="lang-hi">📅 तत्काल बुकिंग के लिए कॉल करें: 9369883530, 9455617432</span><span class="lang-en">For immediate booking call: 9369883530, 9455617432</span>
   </div>
 </section>
 
 <section>
-  <h2 class="section-title">हमारी सेवाएं एवं विशेषताएं</h2>
+  <h2 class="section-title"><span class="lang-hi">हमारी सेवाएं एवं विशेषताएं</span><span class="lang-en">Our Services & Features</span></h2>
   <div class="services-grid">
     <div class="service-card">
-      <h3>🎊 शादी-विवाह कैटरिंग</h3>
-      <p>जयमाल, बारात स्वागत और प्रीतिभोज के सभी शाही शुद्ध शाकाहारी व्यंजन।</p>
+      <h3><span class="lang-hi">🎊 शादी-विवाह कैटरिंग</span><span class="lang-en">Wedding Catering</span></h3>
+      <p><span class="lang-hi">जयमाल, बारात स्वागत और प्रीतिभोज के सभी शाही शुद्ध शाकाहारी व्यंजन।</span><span class="lang-en">Royal pure vegetarian dishes for jaimala, baraat welcome and reception feast.</span></p>
     </div>
     <div class="service-card">
-      <h3>🙏 मुण्डन एवं तिलक</h3>
-      <p>मुण्डन, तिलक, सगाई, जन्मदिन एवं पारिवारिक शुभ अवसरों पर विशेष व्यवस्था।</p>
+      <h3><span class="lang-hi">🙏 मुण्डन एवं तिलक</span><span class="lang-en">Mundan & Tilak</span></h3>
+      <p><span class="lang-hi">मुण्डन, तिलक, सगाई, जन्मदिन एवं पारिवारिक शुभ अवसरों पर विशेष व्यवस्था।</span><span class="lang-en">Special arrangements for tonsure, tilak, engagement, birthdays and family occasions.</span></p>
     </div>
     <div class="service-card">
-      <h3>🍽️ बफर सिस्टम और क्राकरी</h3>
-      <p>आकर्षक बफर स्टॉल, स्वच्छ आधुनिक क्राकरी, बर्तन एवं संपूर्ण बारदाना सुविधा।</p>
+      <h3><span class="lang-hi">🍽️ बफर सिस्टम और क्राकरी</span><span class="lang-en">Buffet System & Crockery</span></h3>
+      <p><span class="lang-hi">आकर्षक बफर स्टॉल, स्वच्छ आधुनिक क्राकरी, बर्तन एवं संपूर्ण बारदाना सुविधा।</span><span class="lang-en">Attractive buffet stalls, clean modern crockery, utensils and complete bardana facility.</span></p>
     </div>
     <div class="service-card">
-      <h3>✅ 100% शुद्ध एवं समयबद्ध</h3>
-      <p>ताज़ी सब्जियों से बना सात्विक भोजन, अनुभवी हलवाई और समय पर तैयारी।</p>
+      <h3><span class="lang-hi">✅ 100% शुद्ध एवं समयबद्ध</span><span class="lang-en">100% Pure & On Time</span></h3>
+      <p><span class="lang-hi">ताज़ी सब्जियों से बना सात्विक भोजन, अनुभवी हलवाई और समय पर तैयारी।</span><span class="lang-en">Sattvic food made from fresh vegetables, experienced chefs and on-time preparation.</span></p>
     </div>
   </div>
 </section>
 
 <section>
-  <h2 class="section-title">हमारे काम की झलक</h2>
+  <h2 class="section-title"><span class="lang-hi">हमारे काम की झलक</span><span class="lang-en">Glimpse of Our Work</span></h2>
   <div class="photo-gallery">
     <img src="photo1.jpg" alt="Sumiran Caters buffet setup">
     <img src="photo2.jpg" alt="Sumiran Caters catering setup">
@@ -365,7 +384,7 @@
 </section>
 
 <section>
-  <h2 class="section-title">ग्राहकों की राय</h2>
+  <h2 class="section-title"><span class="lang-hi">ग्राहकों की राय</span><span class="lang-en">Customer Reviews</span></h2>
   <div class="testimonials">
     <div class="testimonial-card">
       <p class="quote-text">"यहाँ जल्द ही संतुष्ट ग्राहकों की प्रतिक्रियाएं जोड़ी जाएंगी।"</p>
@@ -375,22 +394,22 @@
 </section>
 
 <section>
-  <h2 class="section-title">पैकेज की जानकारी</h2>
+  <h2 class="section-title"><span class="lang-hi">पैकेज की जानकारी</span><span class="lang-en">Package Information</span></h2>
   <div class="pricing-note">
     📋 अपने कार्यक्रम के बजट और मेहमानों की संख्या के अनुसार पैकेज जानने के लिए नीचे फ़ॉर्म भरें, या सीधे कॉल करें: <strong>9369883530</strong>
   </div>
 </section>
 
 <section>
-  <h2 class="section-title">बुकिंग के लिए संपर्क करें</h2>
+  <h2 class="section-title"><span class="lang-hi">बुकिंग के लिए संपर्क करें</span><span class="lang-en">Contact for Booking</span></h2>
   <form id="bookingForm">
-    <label for="name">आपका नाम *</label>
+    <label for="name"><span class="lang-hi">आपका नाम *</span><span class="lang-en">Your Name *</span></label>
     <input type="text" id="name" name="name" required>
 
-    <label for="mobile">मोबाइल नंबर *</label>
+    <label for="mobile"><span class="lang-hi">मोबाइल नंबर *</span><span class="lang-en">Mobile Number *</span></label>
     <input type="tel" id="mobile" name="mobile" required pattern="[0-9]{10}">
 
-    <label for="event">कार्यक्रम *</label>
+    <label for="event"><span class="lang-hi">कार्यक्रम *</span><span class="lang-en">Event *</span></label>
     <select id="event" name="event" required>
       <option value="">चुनें</option>
       <option value="शादी-विवाह">शादी - विवाह</option>
@@ -399,24 +418,24 @@
       <option value="अन्य शुभ अवसर">अन्य शुभ अवसर</option>
     </select>
 
-    <label for="date">तारीख *</label>
+    <label for="date"><span class="lang-hi">तारीख *</span><span class="lang-en">Date *</span></label>
     <input type="date" id="date" name="date" required>
 
-    <label for="guests">मेहमानों की संख्या *</label>
+    <label for="guests"><span class="lang-hi">मेहमानों की संख्या *</span><span class="lang-en">Number of Guests *</span></label>
     <input type="number" id="guests" name="guests" required min="1">
 
-    <button type="submit">WhatsApp पर भेजें</button>
+    <button type="submit"><span class="lang-hi">WhatsApp पर भेजें</span><span class="lang-en">Send on WhatsApp</span></button>
   </form>
 </section>
 
 <footer>
-  <h3>सुमिरन कैटर्स एण्ड बारदाना</h3>
+  <h3><span class="lang-hi">सुमिरन कैटर्स एण्ड बारदाना</span><span class="lang-en">Sumiran Caters & Bardana</span></h3>
   <p>बड़ा घोसियाना, सुमिरन होटल निकट ओवर ब्रिज के नीचे, लखनऊ रोड, रायबरेली</p>
   <p style="margin-top:10px;">
     प्रमुख नंबर: <a href="tel:9369883530">9369883530</a> |
     वैकल्पिक: <a href="tel:9455617432">9455617432</a>
   </p>
-  <a class="map-link" href="https://www.google.com/maps?q=26.2197,81.2500" id="mapsLink">📍 Google Maps पर लोकेशन देखें</a>
+  <a class="map-link" href="https://www.google.com/maps?q=26.2197,81.2500" id="mapsLink"><span class="lang-hi">📍 Google Maps पर लोकेशन देखें</span><span class="lang-en">View on Google Maps</span></a>
 </footer>
 
 <script>
@@ -482,6 +501,20 @@ document.getElementById('shareBtn').addEventListener('click', function() {
     alert('लिंक कॉपी हो गया है!');
   }
 });
+</script>
+<button id="langToggle" onclick="toggleLang()">English</button>
+<script>
+function toggleLang() {
+  var body = document.body;
+  var btn = document.getElementById('langToggle');
+  if (body.classList.contains('show-en')) {
+    body.classList.remove('show-en');
+    btn.textContent = 'English';
+  } else {
+    body.classList.add('show-en');
+    btn.textContent = 'हिंदी';
+  }
+}
 </script>
 </body>
 </html>
