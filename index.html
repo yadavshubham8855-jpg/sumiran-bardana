@@ -282,6 +282,29 @@
     max-width: 600px;
     font-weight: bold;
   }
+
+  .top-bar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  #shareBtn {
+    position: fixed;
+    top: 50px;
+    right: 15px;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    z-index: 999;
+  }
 </style>
 </head>
 <body>
@@ -439,6 +462,26 @@ var observer = new IntersectionObserver(function(entries) {
 }, {threshold: 0.1});
 
 sections.forEach(function(sec) { observer.observe(sec); });
+</script>
+<button id="shareBtn" aria-label="Share">🔗</button>
+<script>
+document.getElementById('shareBtn').addEventListener('click', function() {
+  if (navigator.share) {
+    navigator.share({
+      title: 'Sumiran Caters & Bardana Raebareli',
+      text: 'सुमिरन कैटर्स एण्ड बारदाना - शुद्ध शाकाहारी कैटरिंग व बारदाना सेवा, रायबरेली',
+      url: window.location.href
+    });
+  } else {
+    var tempInput = document.createElement('input');
+    tempInput.value = window.location.href;
+    document.body.appendChild(tempInput);
+    tempInput.select();
+    document.execCommand('copy');
+    document.body.removeChild(tempInput);
+    alert('लिंक कॉपी हो गया है!');
+  }
+});
 </script>
 </body>
 </html>
